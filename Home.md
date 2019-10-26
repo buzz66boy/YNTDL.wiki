@@ -14,7 +14,6 @@ A list of useful pages is below.
 Upcoming v0.1 release
 
 ## Tutorials
-- [Installing and Running ns3-lxc](https://github.com/buzz66boy/YNTDL/wiki/Install-&-Run-ns3-lxc)
 - [Topology Writing](https://github.com/buzz66boy/YNTDL/wiki/Topology-Writing)
 
 ## [Topology Syntax Guide](https://github.com/buzz66boy/YNTDL/wiki/Topology-Syntax-Guide)
