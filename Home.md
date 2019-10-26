@@ -9,7 +9,6 @@ A major portion of the ns3-lxc project was the work to develop a language that s
 
 A list of useful pages is below.
 ## News
-**25 May 2019**: Announcing [YNTDL - Entitle](https://github.com/buzz66boy/ns3-lxc/wiki/YAML-Network-Topology-Description-Language-(YNTDL:-%22Entitle%22))
 
 ## Releases
 Upcoming v0.1 release
