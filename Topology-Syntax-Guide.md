@@ -15,7 +15,6 @@ This guide is meant to complement the [**Topology Writing Tutorial**](https://gi
 - [Accept Ifaces](https://github.com/buzz66boy/ns3-lxc/wiki/ifacesAccepted-&-acceptIfaces-%7C-Topology-Syntax-Guide)
 
 ### Supporting Flags
-- [time](https://github.com/buzz66boy/ns3-lxc/wiki/Time-%7C-Topology-Syntax-Guide)
 - template
 - [position[s]](https://github.com/buzz66boy/ns3-lxc/wiki/Positions-%7C-Topology-Syntax-Guide)
 - [rotation](https://github.com/buzz66boy/ns3-lxc/wiki/Rotation-%7C-Topology-Syntax-Guide)
